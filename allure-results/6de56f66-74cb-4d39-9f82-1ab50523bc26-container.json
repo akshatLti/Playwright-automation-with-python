@@ -1,0 +1,1 @@
+{"uuid": "3f68a22d-cd2c-4265-96cb-3291bbe44b24", "children": ["2ab5bc44-1e4e-4777-ae4c-ec4ed641ef78"], "befores": [{"name": "loans_page", "status": "passed", "start": 1782980764025, "stop": 1782980765140}], "afters": [{"name": "loans_page::<lambda>", "start": 1782980766398}], "start": 1782980764025, "stop": 1782980766398}
